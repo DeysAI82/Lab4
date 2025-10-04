@@ -1,0 +1,19 @@
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb_MarkupCompile.cache
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\bin\Debug\net8.0-windows\04.11 4lb.exe
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\bin\Debug\net8.0-windows\04.11 4lb.deps.json
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\bin\Debug\net8.0-windows\04.11 4lb.runtimeconfig.json
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\bin\Debug\net8.0-windows\04.11 4lb.dll
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\bin\Debug\net8.0-windows\04.11 4lb.pdb
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb.g.resources
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb.AssemblyInfoInputs.cache
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb.AssemblyInfo.cs
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb.csproj.CoreCompileInputs.cache
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb.dll
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\refint\04.11 4lb.dll
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb.pdb
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\04.11 4lb.genruntimeconfig.cache
+C:\Users\DeysAI\source\repos\04.11 4lb\04.11 4lb\obj\Debug\net8.0-windows\ref\04.11 4lb.dll
